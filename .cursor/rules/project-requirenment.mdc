@@ -1,0 +1,196 @@
+---
+alwaysApply: true
+---
+
+Build a Full-Stack Subscription Management System
+✅ Tech Stack:
+
+Frontend & Backend: Next.js (App Router)
+
+Styling: TailwindCSS with a focus on neumorphic design
+
+Database: MongoDB (via Mongoose)
+
+Auth: NextAuth.js
+
+Email: Nodemailer or Resend
+
+Payments: bKash + SSLCommerz
+
+PDF: pdfkit
+
+Hosting: Vercel (preferred)
+
+🎯 Project Objective
+Build a scalable, reusable, flexible full-stack web application for managing monthly subscription-based digital services.
+
+This system will allow admins to manage customers, subscriptions, and billing, while customers can view their subscription status, make payments, and receive automated reminders and invoices.
+
+📁 Structure & Modules
+
+1. Project Setup
+   Next.js with App Router
+
+TailwindCSS with Neumorphism-inspired UI components
+
+ESLint + Prettier setup
+
+SEO-friendly meta tags and Open Graph setup
+
+Reusable layout and component structure
+
+2. Authentication
+   Use NextAuth.js with email/password provider
+
+Role-based auth: admin, customer
+
+JWT session strategy for API compatibility
+
+Auth guard/HOC to protect pages
+
+3. UI/UX Design
+   Responsive and mobile-first
+
+Neumorphic design system (soft shadows, gradients, rounded UI)
+
+Reusable components (inputs, cards, modals, forms)
+
+Consistent color palette with accessible contrast
+
+Animated transitions (using framer-motion or Tailwind transitions)
+
+4. Admin Panel
+   Customer management (CRUD)
+
+Assign or update packages
+
+View reports: paid/unpaid/expiring
+
+Manually trigger reminders
+
+Overview dashboard with metrics
+
+5. Customer Panel
+   View subscription/package
+
+View billing history and invoices
+
+Make payment
+
+View next billing date & status
+
+Download PDF invoices
+
+6. Billing System
+   Monthly billing cycle per user (custom per customer)
+
+Automatic email reminder 3–5 days before due
+
+On-time payment extends subscription by 1 month
+
+Deactivation if overdue
+
+7. Email Reminders
+   Scheduled cron (via Vercel or serverless)
+
+Use Nodemailer or Resend
+
+Email templates with branding and billing details
+
+Optional: Email queue with retry
+
+8. Payment Integration
+   bKash & SSLCommerz test/sandbox APIs
+
+Webhook/API-based confirmation route
+
+Payment logs stored in MongoDB
+
+Secure callback handling
+
+On success, auto-extend user subscription
+
+9. Invoice Generation
+   PDF generator using pdfkit or react-pdf
+
+Auto-generate and attach PDF in confirmation email
+
+Downloadable from user dashboard
+
+
+
+Core Modules to Build:
+🧑‍💼 1. Admin Panel
+Login / Logout
+
+Add/Edit customer
+
+Assign packages
+
+Set billing date
+
+View reports: Paid/Unpaid, Upcoming bills, Expired
+
+Trigger payment reminder
+
+👤 2. Customer Panel
+View package details
+
+View billing date & status
+
+Make payment via bKash/SSLCommerz
+
+Download invoice (PDF)
+
+💸 3. Billing Engine
+Monthly billing cron job
+
+Send email reminders
+
+Auto deactivate expired accounts
+
+Extend subscription on payment success
+
+💳 4. Payment Integration
+bKash + SSLCommerz API (test mode first)
+
+Verify transaction
+
+Confirm & extend subscription
+
+
+
+
+
+✅ Best Practices to Follow
+Area Practice
+Reusability Abstract logic (email, payment, validation) into /lib
+Validation Use zod or yup for form & API validation
+SEO Use next/head, OpenGraph, structured data
+Performance Lazy load images & components, preload data efficiently
+Security Validate backend routes, use CSRF protection, sanitize input
+Scalability Design models and roles to support future multi-tier plans
+Responsiveness Tailwind breakpoints + mobile-first layout
+Speed Optimize font loading, use server components where needed
+
+🧩 Optional Enhancements
+Search and filter customers (admin side)
+
+Package management (create new packages)
+
+Stripe international payment fallback
+
+Dark mode toggle with persisted preference
+
+Multi-language support (i18n)
+
+📦 Deliverables
+Full source code (Next.js project with folders/modules)
+
+Environment configuration template (.env.example)
+
+Deployment instructions (Vercel or other)
+
+API documentation (Swagger or Markdown)
+
+README with usage instructions
